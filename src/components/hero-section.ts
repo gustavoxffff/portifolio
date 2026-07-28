@@ -44,6 +44,13 @@ export class HeroSection extends LitElement {
       margin-top: 2rem;
     }
 
+    .location {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      color: var(--color-purple-secondary);
+      margin-top: 0.5rem;
+    }
+
     @keyframes fadeIn {
       from {
         opacity: 0;
@@ -62,13 +69,15 @@ export class HeroSection extends LitElement {
     return html`
       <section>
         <div class="label">// sobre</div>
-        <h1 class="name">Developer</h1>
+        <h1 class="name">Gustavo Almeida Martins</h1>
         <p class="tagline">
-          De registradores a agentes — construo nas três camadas do software.
+          Software Engineer · Python · FastAPI · PostgreSQL<br />
+          Engenheiro de automação especializado em IA conversacional
         </p>
+        <div class="location">São Paulo, SP</div>
         <div class="whoami">
           $ whoami<br />
-          sistemista · webdev · agent builder
+          sistemista · engenheiro de automação · agent builder
         </div>
       </section>
     `;

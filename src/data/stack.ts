@@ -6,20 +6,24 @@ export interface StackLayer {
 export const stack: StackLayer[] = [
   {
     layer: "baixo nível",
-    technologies: ["C", "Rust", "Linux", "Assembly", "Performance Profiling"],
+    technologies: ["C", "Linux", "Bash", "sys/socket"],
   },
   {
-    layer: "web",
-    technologies: ["TypeScript", "React", "Node.js", "PostgreSQL", "REST APIs"],
+    layer: "backend",
+    technologies: ["Python", "FastAPI", "Java", "Spring", "Peewee", "Gradle"],
   },
   {
-    layer: "IA agêntica",
+    layer: "infra & dados",
+    technologies: ["PostgreSQL", "Redis", "Docker", "Git"],
+  },
+  {
+    layer: "IA & automação",
     technologies: [
-      "LLM Integration",
-      "RAG",
-      "Tool-use Agents",
-      "Multi-agent Systems",
+      "Agentes Autônomos",
+      "IA Conversacional",
       "Prompt Engineering",
+      "Automação WhatsApp",
+      "Pipelines de Dados",
     ],
   },
 ];
