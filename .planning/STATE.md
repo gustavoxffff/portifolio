@@ -40,6 +40,12 @@ Progress: ██████████ 100%
 
 - LinkedIn profile unreachable for scraping — user provided bio text directly
 
+### Quick Tasks Completed
+
+| # | Description | Date | Commit | Directory |
+|---|-------------|------|--------|-----------|
+| 260728-gac | Commit & open draft PR for real data | 2026-07-28 | 035a1b7 | [260728-gac-commit-all-the-info-into-a-pr-branch-and](./quick/260728-gac-commit-all-the-info-into-a-pr-branch-and/) |
+
 ## Session Continuity
 
 Last session: 2026-07-28
