@@ -51,12 +51,14 @@ export class ContactSection extends LitElement {
       <section>
         <div class="label">$ contato</div>
         <div class="links">
-          <a href="mailto:dev@example.com">dev@example.com</a>
-          <a href="https://github.com/username" target="_blank" rel="noopener"
+          <a
+            href="https://github.com/gustavoxffff"
+            target="_blank"
+            rel="noopener"
             >GitHub</a
           >
           <a
-            href="https://linkedin.com/in/username"
+            href="https://www.linkedin.com/in/gustavo-almeida-martins-m7"
             target="_blank"
             rel="noopener"
             >LinkedIn</a
