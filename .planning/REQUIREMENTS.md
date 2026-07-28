@@ -80,7 +80,7 @@
 
 **Coverage:**
 - v1 requirements: 17 total
-- Mapped to phases: 17
+- Mapped to phases: 17 ✓
 - Unmapped: 0 ✓
 
 ---
