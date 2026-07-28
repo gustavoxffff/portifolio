@@ -45,6 +45,7 @@ Progress: ██████████ 100%
 | # | Description | Date | Commit | Directory |
 |---|-------------|------|--------|-----------|
 | 260728-gac | Commit & open draft PR for real data | 2026-07-28 | 035a1b7 | [260728-gac-commit-all-the-info-into-a-pr-branch-and](./quick/260728-gac-commit-all-the-info-into-a-pr-branch-and/) |
+| 260728-ghb | Fix Cloudflare Pages deploy — add wrangler.jsonc | 2026-07-28 | 1a0c81f | [260728-ghb-fix-cloudflare-pages-deploy-add-wrangler](./quick/260728-ghb-fix-cloudflare-pages-deploy-add-wrangler/) |
 
 ## Session Continuity
 
